@@ -1,0 +1,8 @@
+{
+  "appId": "com.example.bookajob",
+  "appName": "Book A Job",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
